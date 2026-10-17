@@ -1,7 +1,7 @@
 # product-case-study
 Product Management Case Studies — Sneha Chikhalkar
 
-Aspiring Product Manager | [Portfolio (Notion)](https://bit.ly/SnehaPMPortfolio) | [LinkedIn](http://www.linkedin.com/in/sneha-chikhalkar)
+Aspiring Product Manager | [Portfolio](https://sneha-chikhalkar.netlify.app) | [LinkedIn](http://www.linkedin.com/in/sneha-chikhalkar)
 
 ## Case Studies
 
