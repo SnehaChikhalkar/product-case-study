@@ -1,17 +1,22 @@
-# product-case-study
-Product Management Case Studies — Sneha Chikhalkar
+# AI Study Assistant
 
-Aspiring Product Manager | [Portfolio](https://sneha-chikhalkar.netlify.app) | [LinkedIn](http://www.linkedin.com/in/sneha-chikhalkar)
+> An AI-powered assistant that helps students organize notes and revise faster.
 
-## Case Studies
+## TL;DR
+- **Problem:** Students juggle PDFs, videos, notes and textbooks, which makes revision slow and stressful.
+- **Goal:** Cut study preparation time by 50%.
+- **Solution:** An AI assistant that brings notes together and supports revision and study planning.
+- **Success metrics:** DAU/WAU, note-creation rate, 7-day retention.
 
-### 1. AI Study Assistant
-Product strategy case study for an AI-powered study assistant — PRD, user research, RICE prioritization, roadmap, and a Power BI dashboard concept for tracking DAU/WAU and retention.
+## What's in this folder
+- `PRD.pdf`: product requirements document
+- `wireframes/`: key screens
+- `dashboard/`: Power BI dashboard concept (mock data)
 
-### 2. Swiggy Product Improvement
-Growth case study proposing a Student Rewards Program to improve repeat orders — includes KPI definition and an Amplitude-style cohort retention analysis.
+## Key decisions
+- **Prioritization:** features ranked with RICE
+- **MVP scope:** [one line: what ships first]
+- **Deliberately not built yet:** [one line]
 
-### 3. Personal Finance Coach (AI)
-Product strategy case study for an AI-powered budgeting and savings tool — PRD, wireframes, and sample SQL queries modeling the underlying data logic.
-
-Full write-ups and visuals: [Portfolio (Notion)](https://bit.ly/SnehaPMPortfolio)
+## Full case study
+[Read it on Notion]( https://bit.ly/SnehaPMPortfolio)
